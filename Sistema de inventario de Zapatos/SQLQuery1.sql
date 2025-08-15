@@ -1,7 +1,7 @@
-CREATE DATABASE ZapatosDB20250443;
+CREATE DATABASE ZapatosDB20250353;
 GO
  
-USE ZapatosDB20250443;
+USE ZapatosDB20250353;
 GO
  
 -- Tabla de Categorías (solo lo básico)

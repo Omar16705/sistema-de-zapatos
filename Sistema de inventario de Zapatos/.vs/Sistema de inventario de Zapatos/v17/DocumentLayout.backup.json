@@ -7,6 +7,10 @@
       "RelativeMoniker": "D:0:0:{BCF16B37-45BD-4202-8719-9514C4FFE6B1}|Modelos\\Modelos.csproj|solutionrelative:modelos\\conexion\\conexiondb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
+      "AbsoluteMoniker": "D:0:0:{AA4B2B69-DBB5-4BDB-9317-661698551569}|Vistas\\Vistas.csproj|c:\\users\\estudiante\\desktop\\sistema de zapatos 20250353\\sistema de inventario de zapatos\\vistas\\formularios\\frmmantenimientozapatos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AA4B2B69-DBB5-4BDB-9317-661698551569}|Vistas\\Vistas.csproj|solutionrelative:vistas\\formularios\\frmmantenimientozapatos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{AA4B2B69-DBB5-4BDB-9317-661698551569}|Vistas\\Vistas.csproj|C:\\Users\\Estudiante\\Desktop\\sistema de zapatos 20250353\\Sistema de inventario de Zapatos\\vistas\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{AA4B2B69-DBB5-4BDB-9317-661698551569}|Vistas\\Vistas.csproj|solutionrelative:vistas\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
@@ -21,10 +25,6 @@
     {
       "AbsoluteMoniker": "D:0:0:{BCF16B37-45BD-4202-8719-9514C4FFE6B1}|Modelos\\Modelos.csproj|C:\\Users\\Estudiante\\Desktop\\sistema de zapatos 20250353\\Sistema de inventario de Zapatos\\modelos\\entidades\\talla.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{BCF16B37-45BD-4202-8719-9514C4FFE6B1}|Modelos\\Modelos.csproj|solutionrelative:modelos\\entidades\\talla.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{AA4B2B69-DBB5-4BDB-9317-661698551569}|Vistas\\Vistas.csproj|c:\\users\\estudiante\\desktop\\sistema de zapatos 20250353\\sistema de inventario de zapatos\\vistas\\formularios\\frmmantenimientozapatos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{AA4B2B69-DBB5-4BDB-9317-661698551569}|Vistas\\Vistas.csproj|solutionrelative:vistas\\formularios\\frmmantenimientozapatos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{BCF16B37-45BD-4202-8719-9514C4FFE6B1}|Modelos\\Modelos.csproj|C:\\Users\\Estudiante\\Desktop\\sistema de zapatos 20250353\\Sistema de inventario de Zapatos\\modelos\\entidades\\zapato.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -50,25 +50,24 @@
               "RelativeToolTip": "Modelos\\Entidades\\Zapato.cs",
               "ViewState": "AgIAAAkAAAAAAAAAAAAAAFMAAAANAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-07-28T20:50:06.184Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-07-28T20:50:06.184Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 1,
               "Title": "frmMantenimientoZapatos.cs",
               "DocumentMoniker": "C:\\Users\\Estudiante\\Desktop\\sistema de zapatos 20250353\\Sistema de inventario de Zapatos\\Vistas\\Formularios\\frmMantenimientoZapatos.cs",
               "RelativeDocumentMoniker": "Vistas\\Formularios\\frmMantenimientoZapatos.cs",
               "ToolTip": "C:\\Users\\Estudiante\\Desktop\\sistema de zapatos 20250353\\Sistema de inventario de Zapatos\\Vistas\\Formularios\\frmMantenimientoZapatos.cs",
               "RelativeToolTip": "Vistas\\Formularios\\frmMantenimientoZapatos.cs",
-              "ViewState": "AgIAACsAAAAAAAAAAAAcwJMAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAABMAAAAAAAAAAAAgwJMAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-07-28T21:20:08.806Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 5,
               "Title": "Talla.cs",
               "DocumentMoniker": "C:\\Users\\Estudiante\\Desktop\\sistema de zapatos 20250353\\Sistema de inventario de Zapatos\\Modelos\\Entidades\\Talla.cs",
               "RelativeDocumentMoniker": "Modelos\\Entidades\\Talla.cs",
@@ -76,12 +75,11 @@
               "RelativeToolTip": "Modelos\\Entidades\\Talla.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAIAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-07-28T20:49:50.233Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-07-28T20:49:50.233Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 4,
               "Title": "Categoria.cs",
               "DocumentMoniker": "C:\\Users\\Estudiante\\Desktop\\sistema de zapatos 20250353\\Sistema de inventario de Zapatos\\Modelos\\Entidades\\Categoria.cs",
               "RelativeDocumentMoniker": "Modelos\\Entidades\\Categoria.cs",
@@ -89,24 +87,22 @@
               "RelativeToolTip": "Modelos\\Entidades\\Categoria.cs",
               "ViewState": "AgIAAAgAAAAAAAAAAAAAwBgAAAAMAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-07-28T20:48:56.631Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-07-28T20:48:56.631Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 3,
               "Title": "frmMantenimientoZapatos.cs [Dise\u00F1o]",
               "DocumentMoniker": "C:\\Users\\Estudiante\\Desktop\\sistema de zapatos 20250353\\Sistema de inventario de Zapatos\\Vistas\\Formularios\\frmMantenimientoZapatos.cs",
               "RelativeDocumentMoniker": "Vistas\\Formularios\\frmMantenimientoZapatos.cs",
               "ToolTip": "C:\\Users\\Estudiante\\Desktop\\sistema de zapatos 20250353\\Sistema de inventario de Zapatos\\Vistas\\Formularios\\frmMantenimientoZapatos.cs [Dise\u00F1o]",
               "RelativeToolTip": "Vistas\\Formularios\\frmMantenimientoZapatos.cs [Dise\u00F1o]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-07-28T19:51:07.859Z",
-              "EditorCaption": " [Dise\u00F1o]"
+              "WhenOpened": "2025-07-28T19:51:07.859Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 2,
               "Title": "Program.cs",
               "DocumentMoniker": "C:\\Users\\Estudiante\\Desktop\\sistema de zapatos 20250353\\Sistema de inventario de Zapatos\\Vistas\\Program.cs",
               "RelativeDocumentMoniker": "Vistas\\Program.cs",
@@ -114,8 +110,7 @@
               "RelativeToolTip": "Vistas\\Program.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAHAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-07-28T19:49:15.752Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-07-28T19:49:15.752Z"
             },
             {
               "$type": "Document",

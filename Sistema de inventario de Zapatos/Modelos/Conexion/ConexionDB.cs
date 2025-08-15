@@ -11,7 +11,7 @@ namespace Modelos.Conexion
     public class ConexionDB
     {
         private static string servidor = "DESKTOP-JVGVM0A\\SQLEXPRESS";
-        private static string basedatos = "ZapatosDB20250443";
+        private static string basedatos = "ZapatosDB20250353";
 
         public static SqlConnection conectar()
         {
